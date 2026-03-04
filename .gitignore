@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+venv/
+.env
+.env.*
+
+db.sqlite3
+
+.vscode/
+.idea/
+
+.DS_Store
+*.log
+gunicorn.ctl
